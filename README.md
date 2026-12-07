@@ -1,4 +1,4 @@
-# HelpDesk – desafio de hospedagem
+git add .# HelpDesk – desafio de hospedagem
 Requisitos: Node.js 22 ou superior e npm.
 Na raiz, execute `npm install` e `npm start`. Abra http://localhost:3000.
 O servidor utiliza PORT (padrão 3000) e DATA_FILE (padrão data/chamados.json).
